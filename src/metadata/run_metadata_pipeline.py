@@ -49,11 +49,7 @@ def run_metadata_pipeline(
         experiment_config=experiment_config,
     )
 
-    datatypes = extract_datatypes(
-        contexts,
-        prompt_set=prompt_set,
-        experiment_config=experiment_config,
-    )
+    datatypes = extract_datatypes(contexts)
 
     return MetadataResult(
         descriptions=descriptions,
